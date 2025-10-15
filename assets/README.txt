@@ -1,0 +1,1 @@
+Place your icon at ./assets/icon.png (recommended 1024x1024).

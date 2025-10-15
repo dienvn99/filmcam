@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "FilmCam",
+    "slug": "filmcam",
+    "owner": "Dienvn",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "sdkVersion": "51.0.0",
+    "platforms": [
+      "android"
+    ],
+    "android": {
+      "package": "com.dienvn.filmcam",
+      "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "filmcam-demo-dienvn"
+      }
+    }
+  }
+}
